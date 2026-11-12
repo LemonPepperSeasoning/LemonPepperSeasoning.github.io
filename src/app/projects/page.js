@@ -4,6 +4,31 @@ import { libre_baskerville } from "../page";
 
 const projectList = [
   {
+    link: "https://kabosulab.com/hinto/",
+    title: "Hinto: Japanese flashcards",
+    description: "An iPhone app that turns photographed pages of Japanese into flashcards, with ready-made Japanese and kanji decks. Free, no account, no tracking.",
+    img: "/static/img/projects/project-hinto.png",
+    date: "28th october, 2026",
+    tag: "IOS App"
+  },
+  {
+    link: "https://kabosulab.com/epoq/",
+    title: "Epoq: Unix time clock",
+    description: "The live Unix timestamp on your iPhone, and a one-tap way to pin the seconds that matter: births, weddings, deploys.",
+    img: "/static/img/projects/project-epoq.png",
+    date: "31st october, 2026",
+    tag: "IOS App"
+  },
+  {
+    link: "https://kabosulab.com/denshi-inkan/",
+    title: "電子印鑑: Digital seal maker",
+    description: "Make round, square and date seals (hanko) and stamp them on PDFs and photos, right from the iPhone share sheet.",
+    img: "/static/img/projects/project-denshi-inkan.svg",
+    imgFit: "object-contain",
+    date: "8th november, 2026",
+    tag: "IOS App"
+  },
+  {
     link: "https://github.com/LemonPepperSeasoning/neural-network-from-scratch",
     title: "Neural netowrk from Scratch with Rust",
     description: "Implemented a neural network from scracth using Rust. More specifically, Multi-Layer Perceptron (MLP).",
@@ -20,9 +45,9 @@ const projectList = [
     tag: "Data Science"
   },
   {
-    link: "https://github.com/LemonPepperSeasoning/Hasher",
+    link: "https://kabosulab.com/hasha/",
     title: "Hasha: Hash collision computer",
-    description: "Hasha is a open source ios-app, which uses brute-force algorithm to find SHA-256 hash collision.",
+    description: "Hasha is an open source iOS app, which uses a brute-force algorithm to find SHA-256 hash collisions on the iPhone's CPU and GPU.",
     img: "/static/img/projects/project-hasha.png",
     date: "10th october, 2022",
     tag: "IOS App"
@@ -74,7 +99,7 @@ export default function Projects() {
                     </div>
                   </div>
                   <div>
-                    <img src={project.img} alt="" class="object-cover w-full rounded-md h-80 md:h-44" />
+                    <img src={project.img} alt="" class={`${project.imgFit || "object-cover"} w-full rounded-md h-80 md:h-44`} />
                   </div>
                 </a>
               </li>

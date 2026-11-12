@@ -37,6 +37,14 @@ export default function Home() {
             <p>
               I'm interested in Robotics & AI.
             </p>
+            <p className="pt-3">
+              I also make small iPhone apps at{" "}
+              <a href="https://kabosulab.com/" className="underline hover:text-gray-500">Kabosu Lab</a>:{" "}
+              <a href="https://kabosulab.com/hinto/" className="underline hover:text-gray-500">Hinto</a> (Japanese flashcards),{" "}
+              <a href="https://kabosulab.com/epoq/" className="underline hover:text-gray-500">Epoq</a> (Unix time clock),{" "}
+              <a href="https://kabosulab.com/hasha/" className="underline hover:text-gray-500">Hasha</a> (SHA-256 collisions) and{" "}
+              <a href="https://kabosulab.com/denshi-inkan/" className="underline hover:text-gray-500">電子印鑑</a> (digital seals).
+            </p>
           </div>
 
           <ul className="flex flex-wrap items-center justify-center mb-10 space-x-4 text-gray-900 dark:text-white">
